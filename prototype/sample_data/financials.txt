@@ -1,0 +1,14 @@
+NORTHWIND LOGISTICS, INC.
+AUDITED STATEMENT OF OPERATIONS (USD)
+For the fiscal years ended December 31, 2024 and 2023
+Independent auditors: Brookfield & Stone LLP
+
+                                        FY2024            FY2023
+Revenue                            $ 4,700,000       $ 3,100,000
+Cost of revenue                    $ 1,833,000       $ 1,240,000
+Gross profit                       $ 2,867,000       $ 1,860,000
+Operating expenses                 $ 5,210,000       $ 3,940,000
+Operating loss                     $(2,343,000)      $(2,080,000)
+
+Note 1: Revenue is recognized on completion of delivery. The FY2024 figure
+differs from preliminary unaudited management estimates previously circulated.

@@ -1,0 +1,21 @@
+{
+  "_comment": "Stand-in for live web research. In offline/mock mode the agent 'researches' the company against this corpus; in live mode the same facts would come from real web_search/web_fetch tool calls.",
+  "company": "Northwind Logistics, Inc.",
+  "sources": [
+    {
+      "url": "https://northwindlogistics.example/about",
+      "retrieved_at": "2026-06-28",
+      "text": "Northwind Logistics is a vertical SaaS company building software for middle-mile freight brokerage. Headquartered in Austin, Texas. Founded in 2019."
+    },
+    {
+      "url": "https://news.example/northwind-series-b-rumor",
+      "retrieved_at": "2026-06-20",
+      "text": "Sources say Austin-based Northwind, which employs around 40 people, is raising a new round. Headcount figures are unconfirmed and vary by source."
+    },
+    {
+      "url": "https://directory.example/northwind",
+      "retrieved_at": "2026-05-30",
+      "text": "Northwind Logistics — Sector: Logistics / Supply Chain Software. Employees: 38 (self-reported, may be outdated)."
+    }
+  ]
+}

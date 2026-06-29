@@ -1,0 +1,7 @@
+# The prototype runs with ZERO third-party packages in offline/mock mode —
+# it uses only the Python standard library (sqlite3, json, dataclasses).
+#
+# The single dependency below is needed ONLY for the live Gemini API path
+# (set GEMINI_API_KEY and `pip install -r requirements.txt`).
+#
+google-genai>=1.0
